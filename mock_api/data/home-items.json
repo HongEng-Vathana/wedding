@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Wedding Venue",
+    "description": "Find and book the perfect place for your special day.",
+    "image_url": "https://picsum.photos/seed/venue/300/300"
+  },
+  {
+    "id": 2,
+    "title": "Photography",
+    "description": "Capture every moment with a professional photographer.",
+    "image_url": "https://picsum.photos/seed/photo/300/300"
+  },
+  {
+    "id": 3,
+    "title": "Catering",
+    "description": "Menus and tasting options for your guests.",
+    "image_url": "https://picsum.photos/seed/food/300/300"
+  },
+  {
+    "id": 4,
+    "title": "Flowers & Decoration",
+    "description": "Bouquets, stage design and table decorations.",
+    "image_url": "https://picsum.photos/seed/flower/300/300"
+  },
+  {
+    "id": 5,
+    "title": "Wedding Dress",
+    "description": "Dresses, suits and fitting appointments.",
+    "image_url": "https://picsum.photos/seed/dress/300/300"
+  },
+  {
+    "id": 6,
+    "title": "Music & MC",
+    "description": "Bands, DJs and a host to keep the party going.",
+    "image_url": "https://picsum.photos/seed/music/300/300"
+  },
+  {
+    "id": 7,
+    "title": "Guest List",
+    "description": "Track invitations and RSVPs in one place.",
+    "image_url": null
+  }
+]
